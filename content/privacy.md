@@ -51,7 +51,7 @@ Purchases are handled by Apple through the App Store. We never see your payment 
 
 ## 9. Children
 
-Recorda is not directed at children under 13 [confirm against the App Store age rating], and we don't knowingly collect their information.
+Recorda is not directed at children under 13, and we don't knowingly collect their information.
 
 ## 10. Security
 
