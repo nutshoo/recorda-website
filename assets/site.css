@@ -43,13 +43,8 @@
   --ink: #1C1B22;             /* body text, device frames */
   --white: #FFFFFF;
 
-  /* Values carried over from the agreed design */
-  --on-dark: #F6F6F6;         /* text on indigo bands */
-  --indigo-mid: #3D2F9E;      /* midpoint of the band gradients */
-  --on-brand-muted: #E4DFFB;  /* small print on brand indigo */
-
-  --gradient-hero: linear-gradient(160deg, var(--brand-indigo) 0%, var(--indigo-mid) 55%, var(--header-indigo) 100%);
-  --gradient-about: linear-gradient(160deg, var(--header-indigo) 0%, var(--indigo-mid) 60%, var(--brand-indigo) 100%);
+  --gradient-hero: linear-gradient(160deg, var(--brand-indigo) 0%, var(--header-indigo) 100%);
+  --gradient-about: linear-gradient(160deg, var(--header-indigo) 0%, var(--brand-indigo) 100%);
 
   --font-body: "Figtree", -apple-system, system-ui, sans-serif;
   --font-brand: "Montserrat Alternates", sans-serif;
@@ -140,7 +135,7 @@ a:hover { color: var(--lilac); }
 .site-header .wordmark {
   margin-left: 64px;
   font-size: 20px;
-  color: var(--on-dark);
+  color: var(--white);
   text-decoration: none;
 }
 .site-header .wordmark:hover { color: var(--lilac); }
@@ -154,7 +149,7 @@ a:hover { color: var(--lilac); }
 .site-nav a {
   padding: 0 14px;
   line-height: 50px;
-  color: var(--on-dark);
+  color: var(--white);
   text-decoration: none;
 }
 .site-nav a[aria-current="page"],
@@ -180,7 +175,7 @@ a:hover { color: var(--lilac); }
   flex-direction: column;
   gap: 20px;
   padding-left: 31px;
-  color: var(--on-dark);
+  color: var(--white);
 }
 .hero-text h1 {
   margin: 0;
@@ -276,7 +271,7 @@ a:hover { color: var(--lilac); }
 .features {
   background: var(--header-indigo);
   padding: 104px var(--gutter) 110px;
-  color: var(--on-dark);
+  color: var(--white);
 }
 .features .container {
   display: flex;
@@ -352,7 +347,7 @@ a:hover { color: var(--lilac); }
 .about {
   background: var(--gradient-about);
   padding: 122px var(--gutter) 110px;
-  color: var(--on-dark);
+  color: var(--white);
 }
 .about .container {
   display: flex;
@@ -381,7 +376,7 @@ a:hover { color: var(--lilac); }
 .contact {
   background: var(--brand-indigo);
   padding: 82px var(--gutter) 55px;
-  color: var(--on-dark);
+  color: var(--white);
 }
 .contact .container {
   display: flex;
@@ -428,7 +423,7 @@ a:hover { color: var(--lilac); }
   background: var(--white);
 }
 .button-light:hover { color: var(--header-indigo); background: var(--lilac); }
-.contact-tip { margin: 0; font-size: 14px; line-height: 22px; color: var(--on-brand-muted); }
+.contact-tip { margin: 0; font-size: 14px; line-height: 22px; color: var(--white); }
 
 .visually-hidden {
   position: absolute;

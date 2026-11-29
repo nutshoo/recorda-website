@@ -47,7 +47,7 @@ To delete one record, open it and delete it. To delete everything, go to Profile
 
 ## 8. Subscriptions
 
-[Placeholder for when paid features launch.] Purchases are handled by Apple through the App Store. We never see your payment details; Apple tells us only what we need to provide what you bought, such as whether a subscription is active.
+Purchases are handled by Apple through the App Store. We never see your payment details; Apple tells us only what we need to provide what you bought, such as whether a subscription is active.
 
 ## 9. Children
 
