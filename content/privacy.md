@@ -31,7 +31,7 @@ Recorda contains no advertising, tracking, or third-party analytics. If you have
 
 ## 4. The recorda.io website
 
-The site is hosted on GitHub Pages. Like any host, GitHub may process technical data such as your IP address to deliver the site, under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We use Cloudflare Web Analytics, which doesn't use cookies, to count visits and page views.
+The site is hosted on GitHub Pages. Like any host, GitHub may process technical data such as your IP address to deliver the site, under [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement). We use Cloudflare Web Analytics, which doesn't use cookies, to count visits and page views. Because we don't track you across sites, we treat all visitors the same whether or not their browser sends a Do Not Track signal.
 
 ## 5. Contacting us
 
@@ -59,4 +59,4 @@ Your records are protected by Apple's iCloud security, including encryption. No 
 
 ## 11. Changes and contact
 
-We'll post updates at recorda.io/privacy with a new effective date, and give notice [in the app and on the website] before any material change. Questions: Nutshoo LLC, Austin, Texas, support@nutshoo.com.
+We'll post any changes on this page at recorda.io/privacy with a new effective date, before they take effect. Questions: Nutshoo LLC, Austin, Texas, support@nutshoo.com.
