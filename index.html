@@ -5,177 +5,194 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Recorda: record and remember</title>
 <meta name="description" content="Recorda is an iPhone and iPad app for recording what you tried, where, and whether it was good, then finding it again on a list or a map. Your records stay in your own iCloud.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;800&amp;family=Jost:wght@400&amp;family=Montserrat+Alternates:wght@700&amp;display=swap">
-<style>
-body{margin:0;background:#F2F2F7}
-a{color:#FFFFFF}a:hover{color:#C7BDF6}
-</style>
+<meta name="theme-color" content="#2B2272">
+<link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/Figtree-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/MontserratAlternates-Bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<!-- Share previews need absolute URLs. Switch to https://recorda.io/ at the domain cutover. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Recorda">
+<meta property="og:title" content="Recorda: record and remember">
+<meta property="og:description" content="An iPhone and iPad app for recording what you tried, where, and whether it was good. Your records stay in your own iCloud.">
+<meta property="og:url" content="https://nutshoo.com/recorda-website/">
+<meta property="og:image" content="https://nutshoo.com/recorda-website/assets/img/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Recorda on iPad and iPhone, with the tagline Record and remember, securely.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Recorda: record and remember">
+<meta name="twitter:description" content="An iPhone and iPad app for recording what you tried, where, and whether it was good. Your records stay in your own iCloud.">
+<meta name="twitter:image" content="https://nutshoo.com/recorda-website/assets/img/og-image.png">
+<meta name="twitter:image:alt" content="Recorda on iPad and iPhone, with the tagline Record and remember, securely.">
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "784089f688f74f2f9a5ad9d58c8f9459"}'></script><!-- End Cloudflare Web Analytics -->
 </head>
 <body>
-<div style="font-family: Figtree, -apple-system, system-ui, sans-serif; font-weight: 800; background: #F2F2F7; color: #1C1B22">
+<a class="skip-link" href="#main">Skip to content</a>
 
-<!-- Header -->
-<header style="background: #2B2272; padding: 0 24px">
-<nav style="max-width: 980px; height: 91px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="#top" style="display: flex; align-items: center; gap: 8px; text-decoration: none; color: #F6F6F6; margin-left: 64px">
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F6F6F6" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 15l6-6M10 9h5v5"></path></svg>
-<span style="font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 20px">Recorda</span>
-</a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0; font-size: 16px">
-<a href="#top" style="text-decoration: none; color: #C7BDF6; padding: 0 14px; line-height: 50px">Home</a>
-<a href="#app" style="text-decoration: none; color: #F6F6F6; padding: 0 14px; line-height: 50px">The App</a>
-<a href="#features" style="text-decoration: none; color: #F6F6F6; padding: 0 14px; line-height: 50px">Features</a>
-<a href="#about" style="text-decoration: none; color: #F6F6F6; padding: 0 14px; line-height: 50px">About Us</a>
-<a href="#contact" style="text-decoration: none; color: #F6F6F6; padding: 0 14px; line-height: 50px">Contact</a>
-</div>
-</nav>
+<header class="site-header">
+  <div class="container">
+    <a class="wordmark" href="#top">Recorda</a>
+    <nav class="site-nav" aria-label="Main">
+      <a href="#top" aria-current="page">Home</a>
+      <a href="#app">The App</a>
+      <a href="#features">Features</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
 </header>
 
-<!-- Hero -->
-<section id="top" style="background: linear-gradient(160deg, #5B45C8 0%, #3D2F9E 55%, #2B2272 100%); padding: 0 24px">
-<div style="max-width: 980px; min-height: 952px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; gap: 32px">
-<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 20px; color: #F6F6F6; padding-left: 31px; box-sizing: border-box">
-<h1 style="margin: 0; font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 60px; line-height: 72px">Recorda</h1>
-<p style="margin: 0; font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 22px">Record and remember, securely.</p>
-<p style="margin: 32px 0 0; font-size: 24px; line-height: 33.6px">Try it yourself. Download now.</p>
-<a href="https://apps.apple.com/us/app/recorda/id1474748983" style="align-self: flex-start; display: inline-flex; flex-direction: column; justify-content: center; width: 137px; height: 41px; box-sizing: border-box; padding: 0 12px; background: #000000; border: 1px solid #A6A6A6; border-radius: 8px; color: #FFFFFF; text-decoration: none; font-family: -apple-system, 'Helvetica Neue', sans-serif; line-height: 1.1">
-<span style="font-size: 8px; font-weight: 400">Download on the</span>
-<span style="font-size: 16px; font-weight: 600">App Store</span>
-</a>
-</div>
-<div style="flex: 1 1 520px; min-width: 0; position: relative; height: 620px; max-width: 100%">
-<div style="position: absolute; right: 0; top: 40px; width: 480px; max-width: 92%; background: #1C1B22; border-radius: 28px; padding: 12px; box-sizing: border-box">
-<img src="assets/img/hero-ipad.webp" alt="Recorda on iPad: the Records list beside a record for Al pastor tacos at Taquería El Sol" style="display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; border-radius: 16px">
-</div>
-<div style="position: absolute; left: 0; top: 200px; width: 200px; max-width: 42%; background: #1C1B22; border-radius: 30px; padding: 10px; box-sizing: border-box; box-shadow: 0 18px 40px rgba(0,0,0,0.35)">
-<img src="assets/img/hero-iphone.webp" alt="Recorda Home screen on iPhone" style="display: block; width: 100%; height: auto; border-radius: 22px">
-</div>
-</div>
-</div>
+<main id="main">
+
+<section id="top" class="hero">
+  <div class="container">
+    <div class="hero-text">
+      <h1>Recorda</h1>
+      <p class="hero-tagline">Record and remember, securely.</p>
+      <p class="lead hero-cta">Try it yourself. Download now.</p>
+      <a class="app-store-badge" href="https://apps.apple.com/us/app/recorda/id1474748983"><img src="assets/img/badges/app-store-badge-black.svg" alt="Download on the App Store" width="123" height="41"></a>
+    </div>
+    <div class="hero-devices">
+      <div class="device hero-ipad">
+        <img src="assets/img/hero-ipad.webp" alt="Recorda on iPad: the Records list beside a record for Al pastor tacos at Taquería El Sol" width="1400" height="1050">
+      </div>
+      <div class="device hero-iphone">
+        <img src="assets/img/hero-iphone.webp" alt="Recorda Home screen on iPhone" width="660" height="1434">
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- The App -->
-<section id="app" style="padding: 68px 24px 40px">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px">
-<div style="flex: 1 1 400px; min-width: 0; padding: 0 29px; box-sizing: border-box">
-<h2 style="margin: 0; font-weight: 800; font-size: 48px; line-height: 67.2px; max-width: 430px">Your Personal Knowledge Base</h2>
-</div>
-<div style="flex: 1 1 400px; min-width: 0; padding: 31px 40px 40px 80px; box-sizing: border-box; display: flex; flex-direction: column; gap: 16px">
-<p style="margin: 0; font-size: 24px; line-height: 33.6px">Enhance your memories</p>
-<p style="margin: 0; font-size: 16px; line-height: 28px; max-width: 372px">One place to quickly and simply record anything you want to retain and recall later. Something or someplace you enjoyed, something you tried that didn't work out, or something you'd like to do in the future.</p>
-<a href="https://apps.apple.com/us/app/recorda/id1474748983" style="align-self: flex-start; margin-top: 30px; display: inline-flex; align-items: center; justify-content: center; width: 183px; height: 42px; box-sizing: border-box; border: none; border-radius: 999px; background: #5B45C8; color: #FFFFFF; text-decoration: none; font-size: 16px">Download the App</a>
-</div>
-</div>
+<section id="app" class="the-app">
+  <div class="container">
+    <div class="the-app-title">
+      <h2 class="section-title">Your Personal Knowledge Base</h2>
+    </div>
+    <div class="the-app-body">
+      <p class="lead">Enhance your memories</p>
+      <p class="body-text">One place to quickly and simply record anything you want to retain and recall later. Something or someplace you enjoyed, something you tried that didn't work out, or something you'd like to do in the future.</p>
+      <a class="button button-primary" href="https://apps.apple.com/us/app/recorda/id1474748983">Download the App</a>
+    </div>
+  </div>
 </section>
 
-<!-- Features -->
-<section id="features" style="background: #2B2272; padding: 104px 24px 110px; color: #F6F6F6">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; padding: 0 29px; box-sizing: border-box">
-<h2 style="margin: 0; font-weight: 800; font-size: 48px; line-height: 67.2px">Features</h2>
-<p style="margin: 0; font-size: 16px; line-height: 28px; max-width: 446px">Recorda provides one simple platform to help you leverage previous decisions and plan for the future.</p>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 88px; margin-top: 150px">
-<div style="display: flex; flex-direction: column; gap: 68px">
-<div style="display: flex; flex-direction: column; gap: 18px"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linejoin="round"/></svg><h3 style="margin: 0; font-weight: 800; font-size: 24px; line-height: 33.6px">Easy</h3></div>
-<p style="margin: 0; font-size: 16px; line-height: 28px">Instantly capture things you've done and want to do. Quickly recall them when you need to. Avoid using separate apps for notes, bookmarks, rating restaurants, places, books, beers, or anything else.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 68px">
-<div style="display: flex; flex-direction: column; gap: 18px"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.8a7 7 0 0 1 14 0c0 5.7-7 11.8-7 11.8z" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.7" r="2.6" fill="none" stroke="#C7BDF6" stroke-width="1.8"/></svg><h3 style="margin: 0; font-weight: 800; font-size: 24px; line-height: 33.6px">Location Based</h3></div>
-<p style="margin: 0; font-size: 16px; line-height: 28px">Location and map integrations provide context for your memories. Remember where you were when you tried that great thing, or saw that cool place you want to visit.</p>
-</div>
-<div style="display: flex; flex-direction: column; gap: 68px">
-<div style="display: flex; flex-direction: column; gap: 18px"><svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.8" y="10.4" width="14.4" height="10.6" rx="2.6" fill="none" stroke="#C7BDF6" stroke-width="1.8"/><path d="M8.2 10.4V7.6a3.8 3.8 0 0 1 7.6 0v2.8" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.7" r="1.5" fill="#C7BDF6"/></svg><h3 style="margin: 0; font-weight: 800; font-size: 24px; line-height: 33.6px">Personal</h3></div>
-<p style="margin: 0; font-size: 16px; line-height: 28px">Your information belongs to you. Avoid "free" big tech services that track your activities. Your history, your interests, and your ideas are stored securely and privately in iCloud.</p>
-</div>
-</div>
-</div>
+<section id="features" class="features">
+  <div class="container">
+    <h2 class="section-title">Features</h2>
+    <p class="body-text">Recorda provides one simple platform to help you leverage previous decisions and plan for the future.</p>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="feature-head">
+          <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9z" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linejoin="round"/></svg>
+          <h3>Easy</h3>
+        </div>
+        <p class="body-text">Instantly capture things you've done and want to do. Quickly recall them when you need to. Avoid using separate apps for notes, bookmarks, rating restaurants, places, books, beers, or anything else.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-head">
+          <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.5s-7-6.1-7-11.8a7 7 0 0 1 14 0c0 5.7-7 11.8-7 11.8z" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="9.7" r="2.6" fill="none" stroke="#C7BDF6" stroke-width="1.8"/></svg>
+          <h3>Location Based</h3>
+        </div>
+        <p class="body-text">Location and map integrations provide context for your memories. Remember where you were when you tried that great thing, or saw that cool place you want to visit.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-head">
+          <svg width="32" height="32" viewBox="0 0 24 24" aria-hidden="true"><rect x="4.8" y="10.4" width="14.4" height="10.6" rx="2.6" fill="none" stroke="#C7BDF6" stroke-width="1.8"/><path d="M8.2 10.4V7.6a3.8 3.8 0 0 1 7.6 0v2.8" fill="none" stroke="#C7BDF6" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="15.7" r="1.5" fill="#C7BDF6"/></svg>
+          <h3>Personal</h3>
+        </div>
+        <p class="body-text">Your information belongs to you. Avoid "free" big tech services that track your activities. Your history, your interests, and your ideas are stored securely and privately in iCloud.</p>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- How it Works -->
-<section id="how" style="padding: 63px 24px 110px">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px; padding: 0 29px; box-sizing: border-box">
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<h2 style="margin: 0 0 32px; font-weight: 800; font-size: 48px; line-height: 67.2px">How it Works</h2>
-<h3 style="margin: 0; font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 24px; line-height: 33.6px">Record</h3>
-<p style="margin: 48px 0 0; font-size: 16px; line-height: 28px; max-width: 215px">Use location-based search to set the context, and then capture your memory with a click.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 17px">
-<div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 11px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/record-choose.webp" alt="Choosing a nearby place to record" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div>
-<div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 11px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/record-entry.webp" alt="Entering a cortado at Bluebonnet Coffee and choosing a rating" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap-reverse; gap: 40px; align-items: flex-start; margin-left: -16px">
-<div style="display: flex; flex-wrap: wrap; gap: 16px">
-<div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 10px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/remember-list.webp" alt="Records list, newest first, with rating filters" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div>
-<div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 10px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/remember-detail.webp" alt="A Bad record for Shoyu ramen with the note way too salty" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div>
-</div>
-<div style="flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 16px; align-self: center">
-<h3 style="margin: 0; font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 24px; line-height: 33.6px">Remember</h3>
-<p style="margin: 16px 0 0; font-size: 16px; line-height: 28px; max-width: 239px">Recall your memories, browsing by date or using search.</p>
-</div>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start">
-<div style="flex: 1 1 280px; min-width: 0; display: flex; flex-direction: column; gap: 16px; padding-top: 188px">
-<h3 style="margin: 0; font-family: 'Montserrat Alternates', sans-serif; font-weight: 700; font-size: 24px; line-height: 33.6px">Relive</h3>
-<p style="margin: 48px 0 0; font-size: 16px; line-height: 28px; max-width: 222px">Revisit your records on the list or the map, and bookmark places you want to try next.</p>
-</div>
-<div style="display: flex; flex-wrap: wrap; gap: 16px"><div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 10px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/relive-map.webp" alt="Map of records in downtown Austin" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div><div style="width: 284px; height: 584px; background: #1C1B22; border-radius: 30px; padding: 10px 12px; box-sizing: border-box"><img loading="lazy" src="assets/img/relive-wanttotry.webp" alt="Want to try: bookmarked places, nearest first" style="display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; border-radius: 20px"></div></div>
-</div>
-</div>
+<section id="how" class="how">
+  <div class="container">
+    <div class="how-row">
+      <div class="how-caption how-record">
+        <h2 class="section-title">How it Works</h2>
+        <h3>Record</h3>
+        <p class="body-text">Use location-based search to set the context, and then capture your memory with a click.</p>
+      </div>
+      <div class="phone-pair">
+        <div class="device phone"><img loading="lazy" src="assets/img/record-choose.webp" alt="Choosing a nearby place to record" width="780" height="1695"></div>
+        <div class="device phone"><img loading="lazy" src="assets/img/record-entry.webp" alt="Entering a cortado at Bluebonnet Coffee and choosing a rating" width="780" height="1695"></div>
+      </div>
+    </div>
+    <div class="how-row how-row-reverse">
+      <div class="phone-pair">
+        <div class="device phone"><img loading="lazy" src="assets/img/remember-list.webp" alt="Records list, newest first, with rating filters" width="780" height="1695"></div>
+        <div class="device phone"><img loading="lazy" src="assets/img/remember-detail.webp" alt="A Bad record for Shoyu ramen with the note way too salty" width="780" height="1695"></div>
+      </div>
+      <div class="how-caption how-remember">
+        <h3>Remember</h3>
+        <p class="body-text">Recall your memories, browsing by date or using search.</p>
+      </div>
+    </div>
+    <div class="how-row">
+      <div class="how-caption how-relive">
+        <h3>Relive</h3>
+        <p class="body-text">Revisit your records on the list or the map, and bookmark places you want to try next.</p>
+      </div>
+      <div class="phone-pair">
+        <div class="device phone"><img loading="lazy" src="assets/img/relive-map.webp" alt="Map of records in downtown Austin" width="780" height="1695"></div>
+        <div class="device phone"><img loading="lazy" src="assets/img/relive-wanttotry.webp" alt="Want to try: bookmarked places, nearest first" width="780" height="1695"></div>
+      </div>
+    </div>
+  </div>
 </section>
 
-<!-- About Us -->
-<section id="about" style="background: linear-gradient(160deg, #2B2272 0%, #3D2F9E 60%, #5B45C8 100%); padding: 122px 24px 110px; color: #F6F6F6">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; padding: 0 29px; box-sizing: border-box">
-<h2 style="flex: 1 1 400px; min-width: 0; margin: 0; font-weight: 800; font-size: 48px; line-height: 67.2px">Our Story</h2>
-<div style="flex: 0 1 375px; min-width: 0; display: flex; flex-direction: column; gap: 36px">
-<p style="margin: 0; font-family: Jost, Futura, sans-serif; font-weight: 400; font-size: 24px; line-height: 33.6px">Some simple things can be difficult to remember</p>
-<p style="margin: 0; font-size: 16px; line-height: 28px">It started with food. Brussels sprouts, specifically. Some dishes might look great on the menu, but the result is not to your liking. That inspired us to create a simple iPhone app to remember which places really had the best Caesar salad or pan-fried Brussels sprouts. We built it for ourselves, and then realized that the location-based memory paradigm could be used for almost anything.</p>
-</div>
-</div>
+<section id="about" class="about">
+  <div class="container">
+    <h2 class="section-title">Our Story</h2>
+    <div class="about-body">
+      <p class="about-lead">Some simple things can be difficult to remember</p>
+      <p class="body-text">It started with food. Brussels sprouts, specifically. Some dishes might look great on the menu, but the result is not to your liking. That inspired us to create a simple iPhone app to remember which places really had the best Caesar salad or pan-fried Brussels sprouts. We built it for ourselves, and then realized that the location-based memory paradigm could be used for almost anything.</p>
+    </div>
+  </div>
 </section>
 
-<!-- Contact -->
-<section id="contact" style="background: #5B45C8; padding: 82px 24px 55px; color: #F6F6F6">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 28px; padding: 0 29px; box-sizing: border-box">
-<h2 style="flex: 1 1 420px; min-width: 0; margin: 0; font-weight: 800; font-size: 48px; line-height: 67.2px; max-width: 421px">Get in touch</h2>
-<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px; padding: 8px 18px 0; box-sizing: border-box">
-<p style="margin: 0; font-size: 18px; line-height: 28px">Questions, ideas or problems with the app? Email us and one of the founders will reply, usually within a few days.</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px">
-<span style="font-size: 24px; font-weight: 600; user-select: all; overflow-wrap: anywhere">support@nutshoo.com</span>
-<button type="button" style="height: 38px; padding: 0 16px; font: inherit; font-size: 15px; font-weight: 600; color: #FFFFFF; background: transparent; border: 1px solid #FFFFFF; border-radius: 999px; cursor: pointer">Copy</button>
-</div>
-<a href="mailto:support@nutshoo.com?subject=Recorda" style="align-self: flex-start; display: inline-flex; align-items: center; height: 46px; padding: 0 24px; font-size: 16px; font-weight: 600; color: #5B45C8; background: #FFFFFF; border-radius: 999px; text-decoration: none">Send us an email</a>
-<p style="margin: 0; font-size: 14px; line-height: 22px; color: #E4DFFB">Tip: include your device and iOS version if something isn't working. Screenshots help too.</p>
-</div>
-</div>
+<section id="contact" class="contact">
+  <div class="container">
+    <h2 class="section-title">Get in touch</h2>
+    <div class="contact-body">
+      <p class="contact-intro">Questions, ideas or problems with the app? Email us and one of the founders will reply, usually within a few days.</p>
+      <div class="contact-address-row">
+        <span class="contact-address" id="support-address">support@nutshoo.com</span>
+        <button type="button" class="copy-button" data-copy="support@nutshoo.com" aria-describedby="support-address">Copy</button>
+        <span class="visually-hidden" role="status" aria-live="polite" data-copy-status></span>
+      </div>
+      <a class="button button-light" href="mailto:support@nutshoo.com?subject=Recorda">Send us an email</a>
+      <p class="contact-tip">Tip: include your device and iOS version if something isn't working. Screenshots help too.</p>
+    </div>
+  </div>
 </section>
 
-<!-- Footer -->
-<footer style="padding: 76px 24px 40px; color: #1C1B22">
-<div style="max-width: 980px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px">
-<div style="display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 24px; padding: 0 84px; box-sizing: border-box">
-<div style="display: flex; flex-direction: column; gap: 28px">
-<span style="display: flex; align-items: center; gap: 8px; font-size: 20px; padding-left: 31px">
-<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1C1B22" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M9 15l6-6M10 9h5v5"></path></svg>Recorda</span>
-<div style="display: flex; flex-wrap: wrap; gap: 30px; font-size: 16px; line-height: 28px">
-<span>Email: <a href="mailto:support@nutshoo.com" style="color: #5B45C8; text-decoration: none">support@nutshoo.com</a></span>
-<span>Austin, Texas</span>
-</div>
-</div>
-<a href="https://apps.apple.com/us/app/recorda/id1474748983" style="display: inline-flex; flex-direction: column; justify-content: center; width: 137px; height: 41px; box-sizing: border-box; padding: 0 12px; background: #000000; border: 1px solid #A6A6A6; border-radius: 8px; color: #FFFFFF; text-decoration: none; font-family: -apple-system, 'Helvetica Neue', sans-serif; line-height: 1.1">
-<span style="font-size: 8px; font-weight: 400">Download on the</span>
-<span style="font-size: 16px; font-weight: 600">App Store</span>
-</a>
-</div>
-<p style="margin: 0; text-align: right; padding-right: 160px; font-size: 16px; line-height: 28px">© 2026 by Nutshoo, LLC.</p>
-</div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-main">
+      <div class="footer-info">
+        <span class="wordmark">Recorda</span>
+        <div class="footer-row">
+          <span>Email: <a href="mailto:support@nutshoo.com">support@nutshoo.com</a></span>
+          <span>Austin, Texas</span>
+        </div>
+        <div class="footer-row">
+          <a href="support/">Support</a>
+          <a href="privacy/">Privacy policy</a>
+        </div>
+      </div>
+      <a class="app-store-badge" href="https://apps.apple.com/us/app/recorda/id1474748983"><img src="assets/img/badges/app-store-badge-black.svg" alt="Download on the App Store" width="123" height="41"></a>
+    </div>
+    <p class="footer-legal">© 2026 by Nutshoo, LLC.</p>
+  </div>
 </footer>
 
-</div>
-<script>
-document.querySelectorAll('button').forEach(function(b){if(b.textContent.trim()!=='Copy')return;b.addEventListener('click',function(){var t='support@nutshoo.com';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy'},1600)}).catch(function(){window.prompt('Copy the address:',t)})})});
-</script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>

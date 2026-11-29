@@ -1,13 +1,40 @@
 # recorda-website
 
-The website for [Recorda](https://apps.apple.com/us/app/recorda/id1474748983), an iPhone and iPad app by Nutshoo LLC. Static HTML and CSS, hosted on GitHub Pages, served at recorda.io.
+The website for [Recorda](https://apps.apple.com/us/app/recorda/id1474748983), an iPhone and iPad app by Nutshoo LLC. It is plain HTML and CSS with no framework and no build step, hosted on GitHub Pages.
 
-This is the starter version exported from the design canvas. See [BRIEF.md](BRIEF.md) for what still needs building and how the domain switch will work.
+| Path | What it is |
+|---|---|
+| `index.html` | Home page |
+| `privacy/index.html`, `support/index.html` | Privacy policy and support pages (source text in `content/`) |
+| `404.html` | Page GitHub Pages shows for any missing URL |
+| `assets/site.css` | All styles. Colours are custom properties named after the roles in `docs/brand-palette.md` |
+| `assets/site.js` | The Copy button in the Contact section |
+| `assets/fonts/` | Self-hosted Montserrat Alternates, Figtree and Jost (`.woff2`, OFL licences alongside) |
+| `assets/img/` | Screenshots, the App Store badge and the share image (`og-image.png`) |
+| `assets/icons/` | Interim favicon and Apple touch icon (white "R" on brand indigo) until the new logo is ready |
 
-Preview locally:
+## Preview locally
 
-```
+From the repo root:
+
+```bash
 python3 -m http.server
 ```
 
-then open http://localhost:8000.
+Then open http://localhost:8000. All links are relative, so the site works at the domain root and under a sub-path. The 404 page only appears on GitHub Pages, but you can open `404.html` directly to check how it looks.
+
+## Publishing
+
+GitHub Pages serves the `main` branch from the repo root (Settings → Pages → Build and deployment → Deploy from a branch → `main` / root). Every push to `main` is live within a minute or two. `.nojekyll` makes Pages serve the files as they are.
+
+The site is at https://nutshoo.com/recorda-website/ until recorda.io is switched over (see [BRIEF.md](BRIEF.md) for the cutover steps). At cutover, also change the absolute `og:url`, `og:image` and `twitter:image` URLs in each page's `<head>` from `https://nutshoo.com/recorda-website/` to `https://recorda.io/`:
+
+```bash
+grep -rl "nutshoo.com/recorda-website" --include='*.html' .
+```
+
+## Rules
+
+- No third-party requests other than Cloudflare Web Analytics. The privacy policy names only GitHub and Cloudflare, so don't add fonts, embeds or scripts from other hosts.
+- Use relative links (`privacy/`, `../assets/...`), never root-relative (`/privacy/`).
+- Colours come from `docs/brand-palette.md` only.
