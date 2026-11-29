@@ -167,7 +167,7 @@ a:hover { color: var(--lilac); }
   padding: 0 var(--gutter);
 }
 .hero .container {
-  min-height: 952px;
+  padding: 64px 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -203,7 +203,7 @@ a:hover { color: var(--lilac); }
   min-width: 0;
   max-width: 100%;
   position: relative;
-  height: 620px;
+  height: 580px;
 }
 .device {
   background: var(--ink);
@@ -212,7 +212,7 @@ a:hover { color: var(--lilac); }
 
 .hero-ipad {
   position: absolute;
-  right: 0;
+  left: 0;
   top: 40px;
   width: 480px;
   max-width: 92%;
@@ -223,8 +223,8 @@ a:hover { color: var(--lilac); }
 
 .hero-iphone {
   position: absolute;
-  left: 0;
-  top: 200px;
+  right: 0;
+  top: 150px;
   width: 200px;
   max-width: 42%;
   border-radius: 30px;
@@ -288,11 +288,11 @@ a:hover { color: var(--lilac); }
 .feature-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 88px;
-  margin-top: 150px;
+  gap: 56px;
+  margin-top: 56px;
 }
-.feature { display: flex; flex-direction: column; gap: 68px; }
-.feature-head { display: flex; flex-direction: column; gap: 18px; }
+.feature { display: flex; flex-direction: column; gap: 12px; }
+.feature-head { display: flex; flex-direction: column; gap: 12px; }
 .feature-head svg { display: block; }
 .feature h3 { margin: 0; font-weight: 800; font-size: 24px; line-height: 33.6px; }
 
@@ -444,20 +444,21 @@ a:hover { color: var(--lilac); }
 
 .site-footer { padding: 76px var(--gutter) 40px; color: var(--ink); }
 .site-footer .container { display: flex; flex-direction: column; gap: 20px; }
+/* Footer content lines up with the 29px inset the sections above use */
 .footer-main {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
   justify-content: space-between;
   gap: 24px;
-  padding: 0 84px;
+  padding: 0 29px;
 }
-.footer-info { display: flex; flex-direction: column; gap: 28px; }
-.footer-info .wordmark { font-size: 20px; padding-left: 31px; }
+.footer-info { display: flex; flex-direction: column; gap: 12px; }
+.footer-info .wordmark { font-size: 22px; line-height: 41px; margin-bottom: 4px; }
 .footer-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px 30px;
+  gap: 4px 28px;
   font-size: 16px;
   line-height: 28px;
 }
@@ -465,11 +466,11 @@ a:hover { color: var(--lilac); }
 .site-footer a:hover { color: var(--header-indigo); text-decoration: underline; }
 .site-footer .app-store-badge:hover { text-decoration: none; }
 .footer-legal {
-  margin: 0;
-  text-align: right;
-  padding-right: 160px;
-  font-size: 16px;
-  line-height: 28px;
+  margin: 20px 29px 0;
+  padding-top: 20px;
+  border-top: 1px solid var(--lilac);
+  font-size: 14px;
+  line-height: 22px;
 }
 
 /* ---------- Reading pages (privacy, support, 404) ---------- */
@@ -523,9 +524,6 @@ a:hover { color: var(--lilac); }
 /* ---------- Tablet ---------- */
 
 @media (max-width: 900px) {
-  .footer-main { padding: 0; }
-  .footer-info .wordmark { padding-left: 0; }
-  .footer-legal { padding-right: 0; text-align: left; }
   .the-app-body { padding: 0 29px; }
   .how-row-reverse { margin-left: 0; }
 }
@@ -548,8 +546,7 @@ a:hover { color: var(--lilac); }
   .section-title { font-size: 36px; line-height: 1.25; }
 
   .hero .container {
-    min-height: 0;
-    padding: 56px 0 48px;
+    padding: 48px 0 40px;
     gap: 40px;
   }
   .hero-text { flex-basis: 100%; padding-left: 0; }
@@ -557,10 +554,10 @@ a:hover { color: var(--lilac); }
   .hero-cta { margin-top: 16px; }
 
   /* Devices keep their overlap but scale with the column width */
-  .hero-devices { flex-basis: 100%; height: auto; aspect-ratio: 1 / 1.18; }
+  .hero-devices { flex-basis: 100%; height: auto; aspect-ratio: 1 / 1.1; }
   .hero-ipad { width: 86%; max-width: none; top: 4%; border-radius: 18px; padding: 8px; }
   .hero-ipad img { border-radius: 10px; }
-  .hero-iphone { width: 37%; max-width: none; top: 30%; border-radius: 20px; padding: 7px; }
+  .hero-iphone { width: 37%; max-width: none; top: 26%; border-radius: 20px; padding: 7px; }
   .hero-iphone img { border-radius: 14px; }
 
   .the-app { padding-top: 56px; }
@@ -605,6 +602,8 @@ a:hover { color: var(--lilac); }
   .contact-address { font-size: 21px; }
 
   .site-footer { padding-top: 56px; }
+  .footer-main { padding: 0; }
+  .footer-legal { margin: 8px 0 0; }
 
   .page { padding-top: 48px; }
   .prose { font-size: 16px; }
