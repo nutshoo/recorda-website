@@ -2,7 +2,7 @@
 
 # Recorda Privacy Policy
 
-Effective date: [date of launch]
+Effective date: 28 November 2026
 
 Recorda is an iPhone and iPad app made by Nutshoo LLC, a small software company in Austin, Texas ("Nutshoo", "we"). This policy covers the Recorda app and the recorda.io website.
 
