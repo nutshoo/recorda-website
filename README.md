@@ -27,11 +27,9 @@ Then open http://localhost:8000. All links are relative, so the site works at th
 
 GitHub Pages serves the `main` branch from the repo root (Settings → Pages → Build and deployment → Deploy from a branch → `main` / root). Every push to `main` is live within a minute or two. `.nojekyll` makes Pages serve the files as they are.
 
-The site is at https://nutshoo.com/recorda-website/ until recorda.io is switched over (see [BRIEF.md](BRIEF.md) for the cutover steps). At cutover, also change the absolute `og:url`, `og:image` and `twitter:image` URLs in each page's `<head>` from `https://nutshoo.com/recorda-website/` to `https://recorda.io/`:
+The site is at https://recorda.io. The `CNAME` file holds the custom domain; GitHub manages it from Settings → Pages, so don't edit or delete it. DNS is at Hover (nameservers `ns1.hover.com` / `ns2.hover.com`), with the records listed in [issue #2](https://github.com/nutshoo/recorda-website/issues/2). The old address, nutshoo.com/recorda-website/, redirects here.
 
-```bash
-grep -rl "nutshoo.com/recorda-website" --include='*.html' .
-```
+The `og:url`, `og:image` and `twitter:image` tags in each page's `<head>` use absolute `https://recorda.io/` URLs, because share previews need them. Update them if the domain ever changes.
 
 ## Rules
 
